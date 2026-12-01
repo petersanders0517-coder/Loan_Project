@@ -1,0 +1,26 @@
+    parameters:
+    Dataframe: The Pandas Dataframe being used.
+
+    Target: Target from Dataframe.
+
+    List: Any type list object can be passed through.
+
+    scale_method: The method of scaling the data utilizes.
+
+    File_path: The filepath in which the CSV file is located.
+
+    ListRange: Any object that can be read with lens can be input here.
+
+    Feature_1: A column in the called Dataframe.
+
+    Feature_2: Another Column in the called Dataframe.
+
+    Redundancy: The Redundancy Level Set.
+
+    Value: A specific row value to be checked.
+
+    L: List called.
+
+    Title: The feature name of the data.
+
+    TF: True or False. Set to True for annotations on, False for annotations off.

@@ -1,0 +1,15 @@
+training data:
+  input_table_name: 
+  sample_size:
+
+feature_cols_list:
+
+
+training:
+  target_column:
+  test_size: .2
+  random_state: 42
+  decile_output_path: Python_Project/output/decile_summary.csv
+  eval_results_output_path: Python_Project/output/model_eval_results.csv
+
+
